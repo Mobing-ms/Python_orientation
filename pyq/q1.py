@@ -4,14 +4,14 @@
 #(c)  Counts and prints the number of attempts made, and states the worst-case number of attempts.
 
 
-def stored_password(pin):
+def check_pin(pin):
     stored_pass = "0471"
     return pin == stored_pass
 attempt = 0
 for i in range(10000):
     guess = f"{i:04d}"
     attempt+=1
-    if stored_password(guess):
+    if check_pin(guess):
         print(f"\nThe password is: {guess}")
         print(f"Number of attempts: {attempt}\n")
 
